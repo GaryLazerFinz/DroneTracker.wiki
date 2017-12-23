@@ -1,2 +1,2 @@
 Welcome to the DroneTracker wiki!  
-[DroneTracker](http://htmlpreview.github.com/GaryLazerFinz/DroneTracker/blob/master/DroneTracker.html)
+[DroneTracker](https://github.com/GaryLazerFinz/DroneTracker/blob/master/DroneTracker.html)
